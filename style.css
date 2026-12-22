@@ -60,12 +60,15 @@ header a:hover{
 }
 
 .news h2{
-    font-size:60px;
+    color:white;
+    font-size:clamp(32px, 5vw, 60px);
+    text-align:center;
 }
 
 .news h3{
     color:white;
-    font-size:45px;
+    font-size:clamp(22px, 3.8vw, 45px);
+    text-align:center;
     position:relative;
     top:40px;
     word-spacing:5px;
@@ -96,35 +99,32 @@ header a:hover{
 .background{
     background-image:url(images/2-e1572336360583.jpg);
     background-attachment:fixed;
-    height:100vh;
+    min-height:100vh;
     background-repeat:no-repeat;
     background-size:cover;
     background-position:center;
+    display:flex;
 }
 
 .container{
-    position:relative;
-    width:578.8px;
-    height:91.54vh;
-    padding:30px 500px;
-    background:white;
+    box-sizing:border-box;
+    width:100%;
+    padding:50px 8vw;
     background-color:transparent;
     border:2px solid rgba(255,255,255,0.5);
     backdrop-filter:blur(8px);
     display:flex;
+    justify-content:center;
+    align-items:center;
 }
 
 .more ul{
     font-size:25px;
-    position:absolute;
-    right:2vw;
-    top:50px;
-    line-height:40px;
-    word-spacing:2px;   
+    line-height:1.6;
+    word-spacing:2px;
     display:flex;
-    justify-content: flex-start;
-    flex-direction: column;
-    right:600px;
+    flex-direction:column;
+    padding-left:1.2em;
 }
 
 .more li{
@@ -173,7 +173,8 @@ header a:hover{
 footer{
     background-color:#000000;
     color:#b7b7b7;
-    height:150px;
+    min-height:150px;
+    padding:24px 16px;
     display:flex;
     flex-direction: column;
     justify-content:center;
@@ -181,4 +182,42 @@ footer{
     font-size:20px;
     line-height:1.8em;
     word-spacing: 3px;
+}
+
+@media (max-width: 800px){
+    .middle{
+        font-size:24px;
+        height:auto;
+        padding:12px;
+        text-align:center;
+    }
+
+    .more ul{
+        font-size:18px;
+    }
+
+    .more li{
+        margin-right:0;
+    }
+
+    .picture{
+        flex-direction:column;
+        padding:40px 20px;
+    }
+
+    .picture div{
+        width:100%;
+        max-width:500px;
+    }
+
+    header ul{
+        font-size:16px;
+        word-spacing:normal;
+    }
+
+    footer{
+        height:auto;
+        padding:24px 16px;
+        text-align:center;
+    }
 }
