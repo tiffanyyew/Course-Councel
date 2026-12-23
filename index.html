@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UTS Course Counsel</title>
     <meta name="description" content="A one-page guide to the degree programmes at University of Technology Sarawak.">
+    <link rel="icon" href="images/icon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,17 +13,22 @@
         <h1>UTS</h1>
         <nav>
             <ul>
-                <li><strong><a href="#">Setting</a></strong></li>
-                <li><strong><a href="#">Help</a></strong></li>
-             </ul>
-         </nav>
+                <li>
+                    <details class="setting">
+                        <summary>Setting</summary>
+                        <label><input type="checkbox" id="bigger"> Bigger text</label>
+                    </details>
+                </li>
+                <li><strong><a href="#contact">Help</a></strong></li>
+            </ul>
+        </nav>
     </header>
 
 <main>
     <section class="news">
         <h2><strong>WELCOME TO OUR WEBSITE</strong></h2>
         <h3><strong>HELP YOU TO CHOOSE YOUR DREAM COURSE</strong></h3>
-        <h4>JOURNEY START</h4>
+        <h4><a href="#courses">JOURNEY START</a></h4>
         <h5><a href="https://www.uts.edu.my/">see more</a></h5>
     </section>
 
@@ -30,45 +36,45 @@
         <h6>Adventure Awaits.</h6>
     </section>
 
-    <section class="background">
+    <section class="background" id="courses" aria-label="Degree programmes">
          <section class="container">
-            <section class="more"><strong>
+            <section class="more">
                 <ul>
-                    <li><a href="#">Bachelor of Accountancy (Honours)</a></li>
-                    <li><a href="#">Bachelor of Art (Hons) Interior Design</a></li>
-                    <li><a href="#">Bachelor of Arts (Hons) in Creative Digital Media</a></li>
-                    <li><a href="#">Bachelor of Arts in Industrial Design (Honours)</a></li>
-                    <li><a href="#">Bachelor of Business (Hons) in Marketing</a></li>
-                    <li><a href="#">Bachelor of Business Administration (Hons)</a></li>
-                    <li><a href="#">Bachelor of Civil Engineering (Hons)</a></li>
-                    <li><a href="#">Bachelor of Computer Science (Hons)</a></li>
-                    <li><a href="#">Bachelor of Electrical Engineering (Honours)</a></li>
-                    <li><a href="#">Bachelor of Food Technology (Hons)</a></li>
-                    <li><a href="#">Bachelor of Mechanical Engineering (Hons)</a></li>
-                    <li><a href="#">Bachelor of Mobile Game Development (Hons)</a></li>
-                    <li><a href="#">Bachelor of Quantity Surveying (Hons)</a></li>
-                    <li><a href="#">Bachelor of Science in Architecture (Hons)</a></li>
-                    <li><a href="#">Bachelor of Science in Property and Construction Management (Hons)</a></li>
-                    <li><a href="#">Bachelor of Technology Management (Honours) </a></li>
-                </ul></strong>
-            </section> 
+                    <li><a href="https://sbm.uts.edu.my/bachelor-of-accountancy-honours/">Bachelor of Accountancy (Honours)</a></li>
+                    <li><a href="https://uts.edu.my/programmes">Bachelor of Arts (Hons) in Interior Design</a></li>
+                    <li><a href="https://scm.uts.edu.my/programme/undergraduate-programme/">Bachelor of Arts (Hons) in Creative Digital Media</a></li>
+                    <li><a href="https://scm.uts.edu.my/programme/undergraduate-programme/">Bachelor of Arts in Industrial Design (Honours)</a></li>
+                    <li><a href="https://sbm.uts.edu.my/programme/undergraduate/bachelor-of-business-honours-in-marketing/">Bachelor of Business (Hons) in Marketing</a></li>
+                    <li><a href="https://sbm.uts.edu.my/programme/undergraduate/">Bachelor of Business Administration (Hons)</a></li>
+                    <li><a href="https://set.uts.edu.my/bachelor-of-civil-engineering-hons/">Bachelor of Civil Engineering (Hons)</a></li>
+                    <li><a href="https://scm.uts.edu.my/programme/undergraduate-programme/">Bachelor of Computer Science (Hons)</a></li>
+                    <li><a href="https://set.uts.edu.my/programmes/">Bachelor of Electrical Engineering (Honours)</a></li>
+                    <li><a href="https://set.uts.edu.my/programmes/">Bachelor of Food Technology (Hons)</a></li>
+                    <li><a href="https://set.uts.edu.my/programmes/">Bachelor of Mechanical Engineering (Hons)</a></li>
+                    <li><a href="https://scm.uts.edu.my/programme/undergraduate-programme/bachelor-of-mobile-game-development-honours/">Bachelor of Mobile Game Development (Hons)</a></li>
+                    <li><a href="https://uts.edu.my/programmes">Bachelor of Quantity Surveying (Hons)</a></li>
+                    <li><a href="https://uts.edu.my/programmes">Bachelor of Science in Architecture (Hons)</a></li>
+                    <li><a href="https://uts.edu.my/programmes">Bachelor of Science in Property and Construction Management (Hons)</a></li>
+                    <li><a href="https://sbm.uts.edu.my/programme/undergraduate/">Bachelor of Technology Management (Honours)</a></li>
+                </ul>
+            </section>
         </section>
     </section>
    
     <section class="picture">
         <div>
-            <img src="images/pic1.jpg" alt="Campus atrium lit up at night" loading="lazy">
+            <img src="images/pic1.webp" width="1024" height="683" alt="Campus atrium lit up at night" loading="lazy">
         </div>
         <div>
-            <img src="images/pic2.jpg" alt="Campus building beside the water at night" loading="lazy">
+            <img src="images/pic2.webp" width="1024" height="683" alt="Campus building beside the water at night" loading="lazy">
         </div>
          <div>
-            <img src="images/pic3.jpg" alt="Pool lined with palm trees at sunset" loading="lazy">
+            <img src="images/pic3.webp" width="1024" height="683" alt="Pool lined with palm trees at sunset" loading="lazy">
          </div>
     </section>
 </main>
     
-    <footer>
+    <footer id="contact">
         <section class="first">
             <p>University of Technology Sarawak,</p>
             <p>No 1 Jalan Universiti,</p> 
@@ -76,9 +82,10 @@
         </section>
 
         <section class="second">
-            <p>T: (+6) 084 367300</p>
+            <p>T: <a href="tel:+6084367300">(+6) 084 367300</a></p>
             <p>F: (+6) 084 367301</p>
         </section>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
